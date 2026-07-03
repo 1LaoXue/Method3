@@ -1,0 +1,236 @@
+{
+  "1cb63d255576": {
+    "structure": [
+      "state",
+      "observation",
+      "belief"
+    ],
+    "feature": "Story: Sally has a ball. She puts it in her basket. When Sally goes out for a walk, Anne moves the ball out of the basket and puts it in the box.",
+    "vector": [
+      0.06382453418595252,
+      0.3481338228324683,
+      0.1856713721773164,
+      0.17793506500326156,
+      0.3539360532130094,
+      0.3384634388648997,
+      0.2127484472865084,
+      0.04254968945730168,
+      0.003868153587027425,
+      0.38874943549625623,
+      0.0019340767935137125,
+      0.24175959918921405,
+      0.16246245065515186,
+      0.46224435364977734,
+      0.1992099097319124,
+      0.17986914179677527
+    ],
+    "utilities": {
+      "goal": 0.28458368654043287
+    },
+    "paths": [],
+    "trials": 1,
+    "successes": 1,
+    "confidence": 1.0,
+    "last_updated": 1781422085.1279416
+  },
+  "5aebf66d7cfa": {
+    "structure": [
+      "belief",
+      "observation",
+      "goal",
+      "state"
+    ],
+    "feature": "Story: Sally has a ball. She puts it in her basket. When Sally goes out for a walk, Anne moves the ball out of the basket and puts it in the box.",
+    "vector": [
+      0.06382453418595252,
+      0.3481338228324683,
+      0.1856713721773164,
+      0.17793506500326156,
+      0.3539360532130094,
+      0.3384634388648997,
+      0.2127484472865084,
+      0.04254968945730168,
+      0.003868153587027425,
+      0.38874943549625623,
+      0.0019340767935137125,
+      0.24175959918921405,
+      0.16246245065515186,
+      0.46224435364977734,
+      0.1992099097319124,
+      0.17986914179677527
+    ],
+    "utilities": {
+      "emotion": -0.045000000000000005,
+      "intention": -0.045000000000000005,
+      "knowledge": -0.045000000000000005
+    },
+    "paths": [],
+    "trials": 3,
+    "successes": 0,
+    "confidence": 0.0,
+    "last_updated": 1781422085.1299458
+  },
+  "3e787bd286ca": {
+    "structure": [
+      "state",
+      "observation",
+      "belief"
+    ],
+    "feature": "Q:Where will Sally look for the ball? A:in the basket,in the box,under the bed",
+    "vector": [
+      0.4393698069851427,
+      0.15943376962330075,
+      0.08527852793804458,
+      0.3151597771623387,
+      0.03522373980049667,
+      0.29105932361463044,
+      0.16128765066543213,
+      0.08342464689591318,
+      0.17797258004461478,
+      0.24656617860347674,
+      0.35409127904709814,
+      0.05747031230607352,
+      0.12235614878067266,
+      0.3281369444572585,
+      0.16499541274969493,
+      0.4301004017744857
+    ],
+    "utilities": {},
+    "paths": [
+      [
+        [
+          "state",
+          "observation",
+          "belief"
+        ],
+        [
+          "belief",
+          "observation",
+          "goal",
+          "state"
+        ]
+      ]
+    ],
+    "trials": 0,
+    "successes": 0,
+    "confidence": 0.5,
+    "last_updated": 1781422085.1299458
+  },
+  "e2c268e2d854": {
+    "structure": [
+      "state",
+      "observation",
+      "belief"
+    ],
+    "feature": "Story: Emma and David are in the kitchen. Emma puts the milk in the fridge. David watches her do this. Later, while Emma is in the garden, David moves the milk to the pantry. Emma returns to the kitch",
+    "vector": [
+      0.30790541741513877,
+      0.01195749193845199,
+      0.3632088176304792,
+      0.28697980652284777,
+      0.17786769258447335,
+      0.19879330347676435,
+      0.014946864923064988,
+      0.05679808670764695,
+      0.30790541741513877,
+      0.17338363310755386,
+      0.26754888212286326,
+      0.2810010605536218,
+      0.3572300716612532,
+      0.3064107309228323,
+      0.33779914726126875,
+      0.07174495163071194
+    ],
+    "utilities": {
+      "goal": 0.28458368654043287
+    },
+    "paths": [],
+    "trials": 1,
+    "successes": 1,
+    "confidence": 1.0,
+    "last_updated": 1781422085.1299458
+  },
+  "883d3a386f9e": {
+    "structure": [
+      "belief",
+      "observation",
+      "goal",
+      "state"
+    ],
+    "feature": "Story: Emma and David are in the kitchen. Emma puts the milk in the fridge. David watches her do this. Later, while Emma is in the garden, David moves the milk to the pantry. Emma returns to the kitch",
+    "vector": [
+      0.30790541741513877,
+      0.01195749193845199,
+      0.3632088176304792,
+      0.28697980652284777,
+      0.17786769258447335,
+      0.19879330347676435,
+      0.014946864923064988,
+      0.05679808670764695,
+      0.30790541741513877,
+      0.17338363310755386,
+      0.26754888212286326,
+      0.2810010605536218,
+      0.3572300716612532,
+      0.3064107309228323,
+      0.33779914726126875,
+      0.07174495163071194
+    ],
+    "utilities": {
+      "emotion": -0.045000000000000005,
+      "intention": -0.045000000000000005,
+      "knowledge": -0.045000000000000005
+    },
+    "paths": [],
+    "trials": 3,
+    "successes": 0,
+    "confidence": 0.0,
+    "last_updated": 1781422085.1299458
+  },
+  "cb63f039e78c": {
+    "structure": [
+      "state",
+      "observation",
+      "belief"
+    ],
+    "feature": "Q:Where does David think Emma believes the milk is? A:in the fridge,in the pantry,on the counter",
+    "vector": [
+      0.128484496825807,
+      0.05322929154212005,
+      0.19823322367410223,
+      0.45520221732571625,
+      0.2129171661684802,
+      0.324882227688112,
+      0.4221633467133659,
+      0.001835492811797243,
+      0.02019042092976967,
+      0.13399097526119874,
+      0.2257656158510609,
+      0.20924618054488572,
+      0.4643796813847025,
+      0.14867491775557667,
+      0.1541813961909684,
+      0.1743718171207381
+    ],
+    "utilities": {},
+    "paths": [
+      [
+        [
+          "state",
+          "observation",
+          "belief"
+        ],
+        [
+          "belief",
+          "observation",
+          "goal",
+          "state"
+        ]
+      ]
+    ],
+    "trials": 0,
+    "successes": 0,
+    "confidence": 0.5,
+    "last_updated": 1781422085.1299458
+  }
+}
